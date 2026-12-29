@@ -1,0 +1,21 @@
+{
+  "domain": "seniorcaregivers.ca",
+  "verified": true,
+  "title": "Senior Caregivers - Home Care Services",
+  "links": [
+    {
+      "text": "Contact us for further details and we will get back to you as soon as possible.",
+      "title": null,
+      "href": "https://seniorcaregivers.ca/contactus.asp"
+    }
+  ],
+  "pages": [
+    {
+      "domain": "seniorcaregivers.ca",
+      "url": "https://seniorcaregivers.ca/contactus.asp",
+      "status": 200,
+      "title": "Live In Nanny - Contact Us",
+      "links": []
+    }
+  ]
+}
